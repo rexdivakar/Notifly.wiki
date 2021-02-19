@@ -31,11 +31,11 @@ Assuming that you know about creating discord webhooks, follow the further instr
     model.fit(callbacks=[MyNotifierCallback()])
    ```  
 
-✅ And Done! Go to your Discord server and you will be able to see output at the end like this:
+✅ And done! Go to your Discord server and you will be able to see output at the end like this:
     
 ![Discord Output](https://i.imgur.com/oDVM244.png)
 
-✅ For Collab Users, the output is shown there as well
+✅ For Collab users, the output is shown there as well
     
 ![Collab](https://i.imgur.com/tI85Xis.png)
 
@@ -59,7 +59,7 @@ TensorFlow Integration can track the following ✨:
 
 🎯 Training loss and accuracy
 
-## Some Trivia about the code for the curious cats 🤔🤩:
+## Some trivia about the code for the curious cats 🤔🤩:
 
  `def notify_on_epoch_begin(self, epoch_interval, graph_interval, hardware_stats_interval):` helps to send messages like: 
 
