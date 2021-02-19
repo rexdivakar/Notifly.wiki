@@ -12,8 +12,8 @@ You can use Notifly to send:
 * Documents
 
 over platforms like:
-* [Telegram](https://github.com/vismitap/Notifly/wiki/Working-with-Telegram)
-* [Discord](https://github.com/vismitap/Notifly/wiki/Working-with-Discord)
-* [Slack](https://github.com/vismitap/Notifly/wiki/Working-with-Slack)
+* [Telegram](https://github.com/rexdivakar/Notifly/wiki/Working-with-Telegram)
+* [Discord](https://github.com/rexdivakar/Notifly/wiki/Working-with-Discord)
+* [Slack](https://github.com/rexdivakar/Notifly/wiki/Working-with-Slack)
 
-Sounds interesting? Head on to the [next page](https://github.com/vismitap/Notifly/wiki/Installation) to know more!✨✨
+Sounds interesting? Head on to the [next page](https://github.com/rexdivakar/Notifly/wiki/Installation) to know more!✨✨
